@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "design-intelligence": {
+      "command": "npx",
+      "args": ["-y", "@rideonone/design-intelligence-mcp"]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+---
+description: Always call Design Intelligence MCP before any UI creation or changes
+alwaysApply: true
+---
+
+# Design Intelligence Before UI (Mandatory)
+
+Before generating, editing, or restyling any UI, you MUST call `get_layout_recommendation` on the `design-intelligence` MCP (`@rideonone/design-intelligence-mcp` / `project-0-PropFlowAI-design-intelligence`) for each page section you will touch.
+
+This applies to every UI task in this project — new screens, component changes, layout tweaks, spacing, colors, typography, and restyles — even when files are not yet open.
+
+## Required workflow
+
+1. Identify every distinct page section involved (hero, sidebar, form block, kanban, drawer, modal, settings panel, etc.).
+2. Discover the tool schema with `GetMcpTools`, then call `get_layout_recommendation` once per section **before** writing or changing UI code.
+3. Use the returned design decisions as the source of truth for layout, spacing, colors, typography, hierarchy, components, and density.
+4. Only deviate if the user explicitly overrides a recommendation.
+
+## Do not
+
+- Skip the MCP call and jump straight into JSX/CSS/HTML for new or changed UI
+- Treat recommendations as optional inspiration
+- Batch-generate an entire screen without section-level recommendations
+- Proceed with UI work if the MCP is unavailable without telling the user

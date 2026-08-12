@@ -1,6 +1,6 @@
 # PropFlow AI
 
-Front-end-only interactive prototype of an AI-powered operational assistant for Nigerian real estate agents.
+Front-end-only interactive prototype of an AI-powered operational assistant for real estate agents.
 
 ## Stack
 
@@ -19,9 +19,11 @@ Open the local URL shown in the terminal (default `http://localhost:5173`).
 
 ## Prototype sections
 
-1. **Ingestion & WhatsApp** — tracking email, form customizer, greeting templates
-2. **Client Intake Preview** — live form + mobile WhatsApp preview
-3. **Quick Listings** — gallery picker + group captioning
-4. **Smart Pipeline** — Kanban + AI match drawer with WhatsApp actions
+1. **Catch new leads** — tracking email, buyer-form questions, greeting templates
+2. **Buyer form** — live form + mobile preview
+3. **Post properties** — gallery picker + group captioning
+4. **Your clients** — Kanban + AI match drawer with WhatsApp actions
+
+A welcome guide helps first-time agents in plain language. Agents can also send feedback with file attachments.
 
 All data is simulated with React `useState` — no backend required.
